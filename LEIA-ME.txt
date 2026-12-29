@@ -1,0 +1,17 @@
+IMPULSO — APLICATIVO INSTALÁVEL (PWA)
+
+Este pacote transforma o Impulso em um aplicativo web instalável (PWA).
+Não é um APK Android nativo; ele é instalado pelo navegador e abre em janela própria.
+
+COMO INSTALAR NO ANDROID
+1. Publique os arquivos deste pacote em um endereço HTTPS (por exemplo, GitHub Pages).
+2. Abra esse endereço no Google Chrome do Android.
+3. Toque no menu ⋮ do Chrome.
+4. Escolha "Instalar app" ou "Adicionar à tela inicial".
+5. Confirme. O ícone do Impulso aparecerá na tela inicial.
+
+IMPORTANTE
+- PWA exige endereço HTTPS para instalação e funcionamento completo offline.
+- Os dados são guardados localmente no navegador/dispositivo e não sincronizam entre aparelhos.
+- Este pacote não inclui login, nuvem, pagamentos nem garantia de monetização.
+- Para publicar/administrar contas e pagamentos, adolescentes devem ter apoio de um responsável.
